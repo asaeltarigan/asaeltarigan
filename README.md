@@ -87,13 +87,6 @@ Abstracts live on my [publications page](https://asaeltarigan.github.io/publicat
   <img alt="Most used languages" width="100%" src="./metrics/languages.svg" />
 </picture>
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./metrics/calendar-dark.svg" />
-  <img alt="Contribution calendar" width="100%" src="./metrics/calendar.svg" />
-</picture>
-
 </div>
 
 ---
