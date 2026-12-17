@@ -10,6 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielasael)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@asaeltarigan)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:gabriel.tarigan@binus.edu)
+[![GitHub stars](https://img.shields.io/github/stars/asaeltarigan?label=Stars&style=for-the-badge&color=96652c&logo=github&logoColor=white)](https://github.com/asaeltarigan)
 
 </div>
 
@@ -18,8 +19,6 @@
 ## 👋 About
 
 I have lectured in the **Artificial Intelligence program at BINUS University, Jakarta** since 2025. My teaching covers machine learning, computer vision, and research methodology, and most of what lives in this account exists because a class needed it: a competition platform, quiz portals, a teaching tool that makes backpropagation visible.
-
-> **Proof over claims.** The systems below are running, and the ones students touch carry real teaching load every week.
 
 | | |
 | :-- | :-- |
