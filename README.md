@@ -10,7 +10,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielasael)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@asaeltarigan)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:gabriel.tarigan@binus.edu)
-[![GitHub stars](https://img.shields.io/github/stars/asaeltarigan?label=Stars&style=for-the-badge&color=96652c&logo=github&logoColor=white)](https://github.com/asaeltarigan)
 
 </div>
 
@@ -75,6 +74,9 @@ Abstracts live on my [publications page](https://asaeltarigan.github.io/publicat
 ## 📊 GitHub stats
 
 <div align="center">
+
+[![GitHub stars](https://img.shields.io/github/stars/asaeltarigan?label=%E2%AD%90%20STARS&style=for-the-badge&color=96652c&labelColor=2f2e38&logo=github&logoColor=white)](https://github.com/asaeltarigan)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/asaeltarigan&query=%24.public_repos&label=REPOS&style=for-the-badge&color=96652c&labelColor=2f2e38&logo=github&logoColor=white)](https://github.com/asaeltarigan?tab=repositories)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg" />
